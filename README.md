@@ -1,20 +1,44 @@
-# Marnguye Tap
+# Homebrew Tap
 
-## How do I install packages?
+My personal collection of macOS applications and tools.
 
-`brew install marnguye/tap/<package>`
+## Applications
 
-You can also run `brew tap marnguye/tap` and then install by name.
-If a formula and a cask share a name, use `brew install --cask` to select the cask.
+| Application                                      | Description                                                  |
+| :----------------------------------------------- | :----------------------------------------------------------- |
+| [Yellowey](https://github.com/marnguye/yellowey) | Keyboard-first calendar and personal productivity workspace. |
 
-Or, in a `brew bundle` `Brewfile`:
+## Installation
 
-```ruby
-tap "marnguye/tap"
-brew "<formula>"
-cask "<cask>"
+Install Yellowey using [Homebrew](https://brew.sh/):
+
+```sh
+brew install --cask marnguye/tap/yellowey
 ```
 
-## Documentation
+Alternatively, add the tap first:
 
-`brew help`, `man brew` or check [Homebrew's documentation](https://docs.brew.sh).
+```sh
+brew tap marnguye/tap
+brew install --cask yellowey
+```
+
+## Updates
+
+Yellowey includes a built-in updater. To update through Homebrew:
+
+```sh
+brew upgrade --cask --greedy yellowey
+```
+
+## Uninstall
+
+```sh
+brew uninstall --cask yellowey
+```
+
+## Links
+
+- [Yellowey source code](https://github.com/marnguye/yellowey)
+- [Releases](https://github.com/marnguye/yellowey/releases)
+- [Report an issue](https://github.com/marnguye/yellowey/issues)
